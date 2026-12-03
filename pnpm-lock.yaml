@@ -13,8 +13,8 @@ importers:
         version: 8.23.0
     devDependencies:
       '@electron/packager':
-        specifier: 20.3.0
-        version: 20.3.0
+        specifier: 20.3.1
+        version: 20.3.1
       electron:
         specifier: 45.3.4
         version: 45.3.4
@@ -43,8 +43,8 @@ packages:
     engines: {node: '>=22.12.0'}
     hasBin: true
 
-  '@electron/packager@20.3.0':
-    resolution: {integrity: sha512-3MvgJgy6YJ5ti0oGGBKrWKdYwpTaoRrhranMDgHSQ6i5t56yZV9IRDyoXTuqBp97LiKqnZeAMe2wTcF/9+fP5g==}
+  '@electron/packager@20.3.1':
+    resolution: {integrity: sha512-CYg4fnx9GPmNzs1EV7Nnb66Ag58CVYRlIGYTE4hluMUACur7hNZ5JBDh1P59HYA27CUQfOncLlN2Dm/fDZRpbw==}
     engines: {node: '>= 22.12.0'}
     hasBin: true
 
@@ -284,7 +284,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@electron/packager@20.3.0':
+  '@electron/packager@20.3.1':
     dependencies:
       '@electron-internal/extract-zip': 1.0.8
       '@electron/asar': 4.3.2
